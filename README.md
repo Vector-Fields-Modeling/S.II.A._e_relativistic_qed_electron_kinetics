@@ -5,14 +5,14 @@ This component implements the algorithmic definition and computational modeling 
 ## 📊 Visual Output
 
 The script renders a comprehensive layout composed of two analytical views:
-* **Electron Kinetics under Ultra-Short Pulse Laser (Exawatt):** A temporal tracking of the electron's Lorentz factor (\(\gamma\)). It displays continuous classical acceleration interleaved with discrete, non-deterministic drop stars marking \(\gamma\)-photon emission events (Quantum Jumps) derived from Monte Carlo selection.
-* **Quantum Parameter Tracking:** A 2D timeline monitoring the invariant quantum parameter \(\chi_e\). It superimposes a dashed horizontal line at the Schwinger Critical Threshold (\(\chi_e = 1\)) to visually map the transition into strong-field QED effects.
+* **Electron Kinetics under Ultra-Short Pulse Laser (Exawatt):** A temporal tracking of the electron's Lorentz factor $\(\gamma\)$. It displays continuous classical acceleration interleaved with discrete, non-deterministic drop stars marking $\gamma$-photon emission events (Quantum Jumps) derived from Monte Carlo selection.
+* **Quantum Parameter Tracking:** A 2D timeline monitoring the invariant quantum parameter $\chi_e$. It superimposes a dashed horizontal line at the Schwinger Critical Threshold $\(\chi_e = 1\)$ to visually map the transition into strong-field QED effects.
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Computes the invariant parameter via \(\chi_e \approx (E_{\text{laser}} / E_{\text{Schwinger}}) \cdot \gamma\) and utilizes a Russian Roulette Monte Carlo rate equation \(P = 0.15 \cdot (1 - e^{-\chi_e^2})\) to determine stochastic radiation emission.
+* **Mathematical Foundations:** Computes the invariant parameter via $\(\chi_e \approx (E_{\text{laser}} / E_{\text{Schwinger}}) \cdot \gamma\)$ and utilizes a Russian Roulette Monte Carlo rate equation $\(P = 0.15 \cdot (1 - e^{-\chi_e^2})\)$ to determine stochastic radiation emission.
 * **Core Dependencies:** `numpy`, `matplotlib`.
-* **Execution Paradigm:** Employs an iterative time-stepping loop at the attosecond scale (\(10^{-18}\) s) to capture high-frequency relativistic field couplings.
+* **Execution Paradigm:** Employs an iterative time-stepping loop at the attosecond scale $10^{-18}$ s to capture high-frequency relativistic field couplings.
 
 ## 🚀 Quick Start
 
